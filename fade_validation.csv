@@ -1,0 +1,7 @@
+frame,elapsed_ms,residual_pixels,corridor_coverage,status
+fade_probe_1000,1019.2,251,0.718861,residual
+fade_probe_2000,2019.52,251,0.718861,residual
+fade_probe_3500,3520.95,251,0.718861,residual
+fade_probe_5000,5020.53,251,0.718861,residual
+fade_probe_6500,6519.94,252,0.718861,residual
+fade_probe_8000,8019.29,0,0,clear

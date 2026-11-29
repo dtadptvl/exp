@@ -1,0 +1,8 @@
+completed=40
+failed=0
+skipped=0
+interruption=
+validation_passed=2/2
+usable_trials=40
+rejected_trials=0
+clearing_wait_ms=8170

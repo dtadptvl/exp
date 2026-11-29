@@ -1,0 +1,17 @@
+scope,model,trials,period_ms,distance_px,phase_ms,jitter_fraction,fit_rmse_px,trial_holdout_rmse_px,pattern_holdout_rmse_px,trial_holdout_95_lo_px,trial_holdout_95_hi_px,pattern_holdout_95_lo_px,pattern_holdout_95_hi_px,trial_delta_to_best_95_lo_px,trial_delta_to_best_95_hi_px,pattern_delta_to_best_95_lo_px,pattern_delta_to_best_95_hi_px,coarse_period_95_lo_ms,coarse_period_95_hi_ms,coarse_distance_95_lo_px,coarse_distance_95_hi_px,alignment_sensitivity_lo_px,alignment_sensitivity_hi_px,render_sensitivity_rmse_px,noise_sensitivity_rmse_px,post_dispatch_sensitivity_rmse_px
+all-comparable,global-fixed-period,40,49.75,,1.5546875,0,5.1333375,5.4802795,,4.8050213,6.154349,,,0.62089145,1.5910147,,,33,50,,,5.0429132,5.2852888,4.2388883,5.0438114,5.1375077
+all-comparable,global-jittered-period,40,41,,5.125,0.45,5.2043929,5.4369979,,4.9747681,5.940381,,,0.67663556,1.3943218,,,35,53,,,5.1345521,5.3367099,4.3823741,5.0654445,5.2417013
+all-comparable,stroke-relative-period,40,49.5,,0,0,4.3805824,4.4130834,,3.8438661,4.8532144,,,0,0,,,48,50,,,4.2254729,4.6229836,3.543212,4.3137654,4.5017945
+all-comparable,elapsed-time-gate,40,46,,0,0,4.3415181,4.610352,,4.1222463,5.2087295,,,-0.52051683,0.90920239,,,46,46,,,4.290525,4.4722513,3.4693865,4.0453723,4.4518688
+all-comparable,displacement-gate,40,,18,0,0,4.796611,4.796611,,4.3597474,5.2914762,,,0.014138514,0.75381743,,,,,18,18,4.796611,4.8665721,3.8744201,4.6772294,4.796611
+all-comparable,travel-distance-gate,40,,18,0,0,5.4291851,5.4291851,,4.8443295,5.9974114,,,0.36806223,1.5053748,,,,,18,24,5.3025573,5.6464691,4.5134194,5.2097639,5.4291851
+all-comparable,time-or-distance-gate,40,39.5,16,0,0,5.1325612,5.2878638,,4.8464246,5.7666906,,,0.51492817,1.2693166,,,38,90,16,24,5.1325612,5.1946251,4.2182847,4.9676133,5.2888299
+all-comparable,time-and-distance-gate,40,16.167,8,0,0,5.1441713,5.5019165,,5.0090626,6.0758523,,,0.59934137,1.4952325,,,4,38,8,24,5.0961202,5.2593414,4.2379686,5.048681,5.1573526
+all-comparable,all-movement-events,40,,,0,0,6.3234986,6.3234986,,5.7528028,6.9670762,,,1.3423115,2.3136452,,,,,,,6.2443859,6.4624853,5.4449495,6.2619755,6.3234986
+all-comparable,trailing-event-coalescing,40,50,,0,0,4.8756526,5.1195422,,4.470392,5.9121334,,,0.16508309,1.2880273,,,48,50,,,4.7926745,5.0375865,4.0096154,4.7571576,4.8167343
+targeted-zigzag-contrast,locked-global-33.33ms,20,33.333333,,11.458333,0,5.2469942,5.4693287,,4.7154703,6.1475149,,,-0.63283733,1.3696979,,,,,,,,,,,
+targeted-zigzag-contrast,locked-global-38ms,20,38,,17.8125,0,5.3401679,5.4593271,,4.6998111,5.9975938,,,-0.69734714,1.3807041,,,,,,,,,,,
+targeted-zigzag-contrast,locked-global-39ms,20,39,,14.625,0,5.525356,5.5774124,,4.953846,6.1553517,,,-0.60748283,1.4822485,,,,,,,,,,,
+targeted-zigzag-contrast,locked-global-40ms,20,40,,1.25,0,5.5351616,5.6628579,,4.9123397,6.3646443,,,-0.30655566,1.4575772,,,,,,,,,,,
+targeted-zigzag-contrast,locked-global-49ms,20,49,,10.71875,0,5.0095959,5.0095959,,4.1263781,6.3567073,,,0,0,,,,,,,,,,,
+targeted-zigzag-contrast,locked-global-50ms,20,50,,1.5625,0,5.4668212,6.1513979,,5.1759151,7.3009349,,,0.11873122,2.193919,,,,,,,,,,,
